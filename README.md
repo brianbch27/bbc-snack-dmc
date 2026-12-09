@@ -1,1 +1,1 @@
-# bbc-receta-dmc
+# bbc-snack-dmc
